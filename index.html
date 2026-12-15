@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0F14" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="Contador de efectivo profesional offline-first con desglose de corte e historial." />
+  <title>Arqueo MX — Contador de Efectivo</title>
+
+  <style>
+    :root {
+      --bg-base: #0B0F14;
+      --bg-surface: #151C24;
+      --bg-elevated: #1E2733;
+      --border-subtle: #2A3644;
+      --text-primary: #F1F5F9;
+      --text-secondary: #94A3B8;
+      --accent: #10B981;
+      --accent-dim: rgba(16, 185, 129, 0.14);
+      --danger: #EF4444;
+      --danger-dim: rgba(239, 68, 68, 0.14);
+      --warning: #F59E0B;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+    }
+
+    html, body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      min-height: 100dvh;
+      overscroll-behavior-y: contain;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(11, 15, 20, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 12px 16px 8px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    .brand h1 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .status-pill {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-dim);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+
+    nav.tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background: var(--bg-surface);
+      padding: 4px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 9px 4px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Main Container */
+    main {
+      padding: 14px 16px calc(135px + var(--safe-bottom));
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .view {
+      display: none;
+      animation: fadeIn 0.15s ease;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Toolbar Actions */
+    .toolbar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.08s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #04130D;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .btn-danger {
+      background: var(--danger-dim);
+      color: #FCA5A5;
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+
+    .btn-sm {
+      min-height: 36px;
+      padding: 0 10px;
+      font-size: 0.78rem;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      font-weight: 700;
+      margin: 16px 0 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Denomination Cards */
+    .denom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .denom-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.15s ease;
+    }
+
+    .denom-card.has-qty {
+      border-color: rgba(16, 185, 129, 0.45);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.04) 0%, var(--bg-surface) 100%);
+    }
+
+    .denom-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .denom-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-type {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .badge-type.billete {
+      color: var(--accent);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .denom-value {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .denom-subtotal {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .denom-subtotal.zero {
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .denom-controls {
+      display: grid;
+      grid-template-columns: 48px 48px 1fr 48px 48px;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .step-btn {
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .step-btn:active {
+      background: var(--accent);
+      color: #04130D;
+    }
+
+    .qty-input {
+      width: 100%;
+      height: 44px;
+      background: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      color: var(--text-primary);
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+    }
+
+    .qty-input:focus {
+      border-color: var(--accent);
+    }
+
+    /* Sticky Footer Total Bar */
+    .footer-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      background: rgba(21, 28, 36, 0.96);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border-subtle);
+      padding: 12px 16px calc(12px + var(--safe-bottom));
+    }
+
+    .footer-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .total-label {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      display: block;
+    }
+
+    .total-amount {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .total-meta {
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+    }
+
+    /* Cards & Forms for Corte / Config / Historial */
+    .panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .panel h2 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .panel p.desc {
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .input-field, .select-field {
+      width: 100%;
+      min-height: 46px;
+      background: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0 12px;
+      color: var(--text-primary);
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .input-field:focus, .select-field:focus {
+      border-color: var(--accent);
+    }
+
+    .preset-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .result-box {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .result-box.ok {
+      border-color: rgba(16, 185, 129, 0.5);
+    }
+
+    .result-box.warn {
+      border-color: rgba(245, 158, 11, 0.5);
+    }
+
+    .result-box.err {
+      border-color: rgba(239, 68, 68, 0.5);
+    }
+
+    .breakdown-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.9rem;
+    }
+
+    .breakdown-row:last-child {
+      border-bottom: none;
+    }
+
+    /* Custom Denom Editor */
+    .config-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      background: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      margin-bottom: 8px;
+    }
+
+    /* Orden, secciones editables y colores */
+    .sortbar { display: flex; gap: 8px; margin: 0 0 4px; }
+    .sortbar .select-field { flex: 1; min-width: 0; }
+    .sortbar .btn { white-space: nowrap; }
+    .denom-card.has-color {
+      border-left: 5px solid var(--dc);
+      background: color-mix(in srgb, var(--dc) 12%, var(--bg-surface));
+    }
+    .denom-card.has-color.has-qty { border-color: var(--dc); }
+    .denom-card.has-color .badge-type { border-color: var(--dc); }
+    .section-label.has-color { border-bottom: 2px solid var(--dc); padding-bottom: 4px; }
+    .section-label.has-color .sec-name { color: var(--text-primary); }
+    .section-label.has-color .sec-name::before {
+      content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+      background: var(--dc); margin-right: 6px;
+    }
+    .sec-name { display: inline-flex; align-items: center; gap: 4px; }
+    .icon-btn {
+      background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border-subtle);
+      border-radius: 8px; min-width: 32px; min-height: 28px; font-size: 0.85rem; cursor: pointer;
+    }
+    .edit-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .edit-row .input-field { flex: 1; min-width: 0; }
+    input[type="color"].color-input {
+      width: 44px; height: 40px; padding: 2px; border-radius: 10px; cursor: pointer;
+      background: var(--bg-base); border: 1px solid var(--border-subtle); flex: none;
+    }
+    input[type="color"].color-input.empty { opacity: 0.45; }
+    .config-item .cfg-right { display: flex; align-items: center; gap: 6px; }
+
+    /* History Cards */
+    .history-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+
+    .history-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6px;
+    }
+
+    .history-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .history-date {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+    }
+
+    .history-total {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .history-detail {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin: 8px 0;
+      line-height: 1.45;
+    }
+
+    .history-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      top: 76px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-10px);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--accent);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 60;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    [hidden]{display:none!important}
+    .drag-h{background:none;border:0;color:var(--text-secondary);font-size:1.3rem;line-height:1;padding:6px 8px;min-width:40px;min-height:40px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;flex:none}
+    .sec-group.dragging,.denom-card.dragging{position:relative;z-index:20;opacity:.93;box-shadow:0 12px 30px rgba(0,0,0,.6);outline:2px solid var(--accent);transition:none}
+    .sec-group{margin-bottom:6px}
+    .sec-name{display:inline-flex;align-items:center;gap:2px}
+    .denom-info{min-width:0}
+    .voice-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    .voice-interim{min-height:1.3em;margin-top:6px;font-size:.95rem;color:var(--accent)}
+    .voice-log{margin-top:6px;display:flex;flex-direction:column;gap:6px}
+    .vl{font-size:.88rem;padding:8px 10px;border-radius:var(--radius-md);border:1px solid var(--border-subtle);line-height:1.35}
+    .vl.ok{border-color:rgba(16,185,129,.5)}.vl.err{border-color:rgba(239,68,68,.5);color:#FCA5A5}.vl.warn{border-color:rgba(245,158,11,.5)}
+    .vl button{margin:6px 6px 0 0}
+    .mic-btn{width:52px;height:52px;min-width:52px;border-radius:50%;padding:0;font-size:1.4rem;flex:none}
+    .mic-btn.rec,#btnMic.rec{background:#ef4444;border-color:#ef4444;color:#fff;animation:micp 1.2s infinite}
+    @keyframes micp{0%{box-shadow:0 0 0 0 rgba(239,68,68,.6)}100%{box-shadow:0 0 0 14px rgba(239,68,68,0)}}
+    .note{font-size:.84rem;color:var(--text-secondary);margin-top:4px;line-height:1.4}
+    .diff{margin-top:10px;padding:10px 12px;border-radius:var(--radius-md);font-weight:700;font-size:.9rem;border:1px solid var(--border-subtle);text-align:center}
+    .diff.ok{color:var(--accent);border-color:rgba(16,185,129,.5)}
+    .diff.warn{color:var(--warning);border-color:rgba(245,158,11,.5)}
+    .diff.err{color:#FCA5A5;border-color:rgba(239,68,68,.5)}
+    dialog{margin:auto;width:min(92vw,420px);background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:18px}
+    dialog::backdrop{background:rgba(0,0,0,.6)}
+    #dlgMsg{font-size:.95rem;line-height:1.4;margin-bottom:12px}
+    .dlg-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-top">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>Arqueo MX</h1>
+      </div>
+      <span class="status-pill" id="offlineBadge">100% Offline</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="conteo" role="tab">Conteo</button>
+      <button class="tab-btn" data-tab="corte" role="tab">Meta / Corte</button>
+      <button class="tab-btn" data-tab="historial" role="tab">Historial</button>
+      <button class="tab-btn" data-tab="ajustes" role="tab">Valores</button>
+    </nav>
+  </header>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main>
+    <!-- VISTA 1: CONTEO EN TIEMPO REAL -->
+    <section id="view-conteo" class="view active">
+      <div class="toolbar">
+        <button class="btn btn-danger btn-sm" id="btnLimpiar">Limpiar conteo</button>
+        <button class="btn btn-sm" id="btnCopiarResumen">Copiar desglose</button>
+        <button class="btn btn-sm" id="btnDeshacer" hidden>↶ Deshacer</button>
+      </div>
+
+      <div class="panel" id="panelVoz" style="padding:12px">
+        <div class="voice-row">
+          <button type="button" class="btn btn-primary" id="btnMic" aria-pressed="false">🎤 Contar por voz</button>
+          <select id="vozModo" class="select-field" aria-label="Modo de voz" style="flex:1;min-width:150px">
+            <option value="set">Reemplazar cantidad</option>
+            <option value="add">Sumar a lo contado</option>
+          </select>
+        </div>
+        <div id="vozEstado" class="note">Di por ejemplo: "36 monedas de 1 peso". Para corregir di "más 5 monedas de 2 pesos", "quita 3 billetes de 50" o "deshacer".</div>
+        <div id="vozInterim" class="voice-interim" aria-live="polite"></div>
+        <div id="vozLog" class="voice-log"></div>
+      </div>
+
+      <div class="panel" style="padding:12px">
+        <label for="inputEsperado" class="note" style="display:block;margin:0 0 6px;font-weight:600">Esperado en caja ($ MXN): ventas + fondo (opcional)</label>
+        <input type="number" id="inputEsperado" class="input-field" inputmode="decimal" step="0.01" min="0" placeholder="Ej. 4520.50" />
+        <div id="diffBox" class="diff" hidden></div>
+      </div>
+
+      <div class="sortbar">
+        <select id="ordenCriterio" class="select-field" aria-label="Ordenar por">
+          <option value="valor">Ordenar por valor</option>
+          <option value="cantidad">Ordenar por cantidad</option>
+          <option value="subtotal">Ordenar por subtotal</option>
+          <option value="manual">Orden manual (arrastrar ⠿)</option>
+        </select>
+        <button type="button" class="btn btn-sm" id="btnOrden">↓ Mayor a menor</button>
+      </div>
+
+      <div id="contenedorDenominaciones"></div>
+    </section>
+
+    <!-- VISTA 2: DESGLOSE AUTOMÁTICO (META / CORTE) -->
+    <section id="view-corte" class="view">
+      <div class="panel">
+        <h2>Calculadora de Meta / Corte</h2>
+        <p class="desc">Ingresa el monto exacto que deseas retirar o dejar como fondo de caja. El algoritmo seleccionará los billetes y monedas disponibles en tu conteo actual.</p>
+
+        <div class="form-group">
+          <label for="modoCorte">Modo</label>
+          <select id="modoCorte" class="select-field">
+            <option value="retirar">Retirar este monto de la caja</option>
+            <option value="dejar">Dejar este monto como fondo (retirar el resto)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="inputMeta">Monto ($ MXN)</label>
+          <input type="number" id="inputMeta" class="input-field" inputmode="decimal" step="0.01" min="0" placeholder="Ej. 1500.00" />
+        </div>
+
+        <div class="preset-row">
+          <button class="btn btn-sm preset-meta" data-val="500">$500</button>
+          <button class="btn btn-sm preset-meta" data-val="1000">$1,000</button>
+          <button class="btn btn-sm preset-meta" data-val="1500">$1,500</button>
+          <button class="btn btn-sm preset-meta" data-val="2000">$2,000</button>
+          <button class="btn btn-sm preset-meta" data-val="3000">$3,000</button>
+        </div>
+
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-primary" id="btnCalcularCorte" style="flex: 1;">Calcular desglose</button>
+        </div>
+
+        <div id="resultadoCorte"></div>
+      </div>
+    </section>
+
+    <!-- VISTA 3: HISTORIAL DE CORTES -->
+    <section id="view-historial" class="view">
+      <div class="toolbar" style="justify-content: space-between; align-items: center;">
+        <span class="section-label" style="margin: 0;">Registros guardados</span>
+        <button class="btn btn-danger btn-sm" id="btnBorrarHistorial">Borrar todo</button>
+      </div>
+      <div id="listaHistorial"></div>
+    </section>
+
+    <!-- VISTA 4: DENOMINACIONES PERSONALIZABLES -->
+    <section id="view-ajustes" class="view">
+      <div class="panel">
+        <h2>Añadir denominación personalizada</h2>
+        <p class="desc">Agrega cualquier valor especial (ej. $0.20, $55.00, vales o monedas extranjeras).</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;" class="form-group">
+          <div>
+            <label for="nuevoValor">Valor ($)</label>
+            <input type="number" id="nuevoValor" class="input-field" inputmode="decimal" step="0.01" min="0.01" placeholder="Ej. 0.20" />
+          </div>
+          <div>
+            <label for="nuevoTipo">Tipo</label>
+            <select id="nuevoTipo" class="select-field">
+              <option value="billete">Billete</option>
+              <option value="moneda">Moneda</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="btnAgregarDenom" style="width: 100%;">Agregar denominación</button>
+      </div>
+
+      <div class="panel">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+          <h2 style="margin: 0;">Denominaciones activas</h2>
+          <button class="btn btn-sm" id="btnRestaurarMX">Restaurar MX</button>
+        </div>
+        <div id="listaConfigDenom"></div>
+      </div>
+      <div class="panel" id="panelSecciones">
+        <h2>Secciones y colores</h2>
+        <p class="desc">Cambia el nombre y el color de cada sección. El color de cada denominación se elige en la lista de arriba.</p>
+        <div id="listaSecciones"></div>
+        <div class="toolbar" style="margin:0">
+          <button class="btn btn-sm" id="btnPaleta">Paleta sugerida</button>
+          <button class="btn btn-sm" id="btnQuitarColores">Quitar colores</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Respaldo de datos</h2>
+        <p class="desc">Tus datos viven solo en este dispositivo. Exporta un respaldo antes de borrar datos del navegador o cambiar de teléfono.</p>
+        <div class="toolbar" style="margin:0">
+          <button class="btn btn-sm" id="btnExportJson">Exportar respaldo</button>
+          <button class="btn btn-sm" id="btnImportJson">Importar respaldo</button>
+          <button class="btn btn-sm" id="btnExportCsv">Historial CSV</button>
+        </div>
+        <input type="file" id="fileImport" accept="application/json,.json" hidden />
+      </div>
+      <div class="panel">
+        <h2>Instalación y diagnóstico</h2>
+        <p class="desc">Si Chrome no deja instalar la app, toca "Verificar" para ver qué archivo falta en tu repositorio.</p>
+        <div class="toolbar" style="margin:0">
+          <button class="btn btn-primary btn-sm" id="btnInstalar" hidden>Instalar app</button>
+          <button class="btn btn-sm" id="btnDiag">Verificar instalación</button>
+        </div>
+        <pre id="diagOut" class="note" style="white-space:pre-wrap;margin-top:10px"></pre>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="dlg" aria-labelledby="dlgMsg">
+    <form method="dialog">
+      <p id="dlgMsg"></p>
+      <input id="dlgInput" class="input-field" maxlength="80" hidden />
+      <div class="dlg-actions">
+        <button type="button" class="btn" id="dlgNo">Cancelar</button>
+        <button type="submit" value="ok" class="btn btn-primary" id="dlgOk">Aceptar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- BARRA INFERIOR DE TOTAL EN TIEMPO REAL -->
+  <div class="footer-bar">
+    <div class="footer-inner">
+      <div>
+        <span class="total-label">TOTAL EN CAJA</span>
+        <div class="total-amount" id="totalGlobal">$0.00</div>
+        <div class="total-meta" id="resumenPiezas">0 billetes · 0 monedas</div>
+      </div>
+      <button type="button" class="btn mic-btn" id="btnMicFooter" aria-label="Contar por voz" aria-pressed="false">🎤</button>
+      <button class="btn btn-primary" id="btnGuardarCorte">Guardar corte</button>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      /* =====================================================================
+         1. CONFIGURACIÓN Y ESTADO CONSTITUCIONAL (ARITMÉTICA ENTERA EN CENTAVOS)
+         ===================================================================== */
+      const STORAGE_KEY = "arqueo_mx_pasef_v1";
+
+      const DEFAULT_DENOMINATIONS = [
+        { id: "b1000", cents: 100000, type: "billete" },
+        { id: "b500",  cents: 50000,  type: "billete" },
+        { id: "b200",  cents: 20000,  type: "billete" },
+        { id: "b100",  cents: 10000,  type: "billete" },
+        { id: "b50",   cents: 5000,   type: "billete" },
+        { id: "b20",   cents: 2000,   type: "billete" },
+        { id: "m20",   cents: 2000,   type: "moneda" },
+        { id: "m10",   cents: 1000,   type: "moneda" },
+        { id: "m5",    cents: 500,    type: "moneda" },
+        { id: "m2",    cents: 200,    type: "moneda" },
+        { id: "m1",    cents: 100,    type: "moneda" },
+        { id: "m050",  cents: 50,     type: "moneda" }
+      ];
+
+      const DEFAULT_SECTIONS = {
+        billete: { title: "Billetes", color: null },
+        moneda:  { title: "Monedas",  color: null }
+      };
+      const SUGGESTED_COLORS = {
+        b1000: "#a78bfa", b500: "#d97706", b200: "#22c55e", b100: "#ef4444", b50: "#ec4899", b20: "#3b82f6",
+        m20: "#eab308", m10: "#eab308", m5: "#94a3b8", m2: "#94a3b8", m1: "#94a3b8", m050: "#94a3b8"
+      };
+      const HEX = /^#[0-9a-fA-F]{6}$/;
+      const cleanColor = c => (typeof c === "string" && HEX.test(c)) ? c.toLowerCase() : null;
+
+      const MAX_QTY = 999999, MAX_DENOM = 100000000, MAX_HISTORY = 500, MAX_DENOMS = 40;
+      const $ = id => document.getElementById(id);
+      let loadWarn = "";
+      let state = loadState();
+      let lastComputedCorte = null;
+      let undoCounts = null;
+
+      /* Convierte texto "1234.5" a centavos enteros sin pasar por flotantes. null si es inválido. */
+      function parseMoney(str) {
+        const m = /^(\d{1,12})(?:\.(\d{1,2}))?$/.exec(String(str).trim());
+        if (!m) return null;
+        return Number(m[1]) * 100 + Number((m[2] || "").padEnd(2, "0"));
+      }
+
+      function sanitizeState(p) {
+        p = p && typeof p === "object" ? p : {};
+        const seen = new Set(), dens = [];
+        (Array.isArray(p.denominations) ? p.denominations : []).forEach(d => {
+          if (!d || typeof d.id !== "string" || seen.has(d.id)) return;
+          if (!Number.isSafeInteger(d.cents) || d.cents <= 0 || d.cents > MAX_DENOM) return;
+          if (d.type !== "billete" && d.type !== "moneda") return;
+          if (dens.length >= MAX_DENOMS) return;
+          seen.add(d.id); dens.push({ id: d.id.slice(0, 40), cents: d.cents, type: d.type, color: cleanColor(d.color) });
+        });
+        const base = dens.length ? dens : structuredClone(DEFAULT_DENOMINATIONS);
+        const ids = new Set(base.map(d => d.id));
+        const counts = {};
+        if (dens.length && p.counts && typeof p.counts === "object") {
+          Object.keys(p.counts).forEach(id => {
+            const q = p.counts[id];
+            if (ids.has(id) && Number.isSafeInteger(q) && q > 0) counts[id] = Math.min(q, MAX_QTY);
+          });
+        }
+        const history = (Array.isArray(p.history) ? p.history : []).filter(h => h && Array.isArray(h.items)).slice(0, MAX_HISTORY).map(h => {
+          const items = h.items.filter(i => i && Number.isSafeInteger(i.cents) && i.cents > 0 && Number.isSafeInteger(i.qty) && i.qty > 0)
+            .map(i => ({ id: String(i.id).slice(0, 40), cents: i.cents, type: i.type === "moneda" ? "moneda" : "billete", qty: Math.min(i.qty, MAX_QTY), subtotalCents: i.cents * Math.min(i.qty, MAX_QTY) }));
+          return {
+            id: h.id || Date.now(), iso: typeof h.iso === "string" ? h.iso.slice(0, 30) : "",
+            date: String(h.date || "").slice(0, 40), note: String(h.note || "").slice(0, 80),
+            totalCents: items.reduce((a, i) => a + i.subtotalCents, 0),
+            expectedCents: Number.isSafeInteger(h.expectedCents) && h.expectedCents >= 0 ? h.expectedCents : null,
+            items
+          };
+        });
+        const ps = p.sections && typeof p.sections === "object" ? p.sections : {};
+        const sections = {};
+        ["billete", "moneda"].forEach(t => {
+          const s0 = ps[t] && typeof ps[t] === "object" ? ps[t] : {};
+          const title = typeof s0.title === "string" ? s0.title.trim().slice(0, 30) : "";
+          sections[t] = { title: title || DEFAULT_SECTIONS[t].title, color: cleanColor(s0.color) };
+        });
+        const sortBy = ["valor", "cantidad", "subtotal", "manual"].includes(p.sortBy) ? p.sortBy : "valor";
+        const order = p.order === "asc" ? "asc" : "desc";
+        const so = Array.isArray(p.secOrder) ? p.secOrder.filter((t, i, a) => (t === "billete" || t === "moneda") && a.indexOf(t) === i) : [];
+        const secOrder = so.length === 2 ? so : ["billete", "moneda"];
+        const manual = (Array.isArray(p.manual) ? p.manual : []).filter((id, i, a) => typeof id === "string" && ids.has(id) && a.indexOf(id) === i);
+        return { v: 4, sections, sortBy, order, secOrder, manual, voiceMode: p.voiceMode === "add" ? "add" : "set", denominations: base, counts, history, expectedCents: Number.isSafeInteger(p.expectedCents) && p.expectedCents >= 0 ? p.expectedCents : null };
+      }
+
+      function loadState() {
+        let raw = null;
+        try {
+          raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) return sanitizeState(JSON.parse(raw));
+        } catch (e) {
+          try { if (raw) localStorage.setItem(STORAGE_KEY + "_corrupto", raw); } catch (_) {}
+          loadWarn = "Datos dañados: se guardó una copia y se restauraron valores base";
+        }
+        return sanitizeState({});
+      }
+
+      let saveWarned = false;
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          saveWarned = false;
+        } catch (e) {
+          if (!saveWarned) { showToast("No se pudo guardar: exporta un respaldo"); saveWarned = true; }
+        }
+      }
+
+      function centsPlain(c) {
+        const sign = c < 0 ? "-" : ""; c = Math.abs(c);
+        return sign + Math.floor(c / 100) + "." + String(c % 100).padStart(2, "0");
+      }
+
+      function diffInfo(total, exp) {
+        if (exp == null) return null;
+        const d = total - exp;
+        return { d, cls: d === 0 ? "ok" : d > 0 ? "warn" : "err",
+          text: d === 0 ? "Cuadra ✔" : d > 0 ? "Sobrante " + formatCents(d) : "Faltante " + formatCents(-d) };
+      }
+
+      function updateDiff() {
+        const box = $("diffBox"); if (!box) return;
+        const info = diffInfo(getTotals().totalCents, state.expectedCents);
+        box.hidden = !info;
+        if (info) { box.className = "diff " + info.cls; box.textContent = info.text; }
+      }
+
+      function pushUndo() { undoCounts = structuredClone(state.counts); $("btnDeshacer").hidden = false; }
+
+      /* Diálogo propio (reemplaza prompt/confirm, que bloquean y se ven mal en PWA) */
+      function ask({ msg, input = false, def = "", ok = "Aceptar", danger = false }) {
+        return new Promise(resolve => {
+          const d = $("dlg"), i = $("dlgInput");
+          $("dlgMsg").textContent = msg; i.hidden = !input; i.value = def;
+          $("dlgOk").textContent = ok; $("dlgOk").className = "btn " + (danger ? "btn-danger" : "btn-primary");
+          d.returnValue = "";
+          d.onclose = () => resolve(d.returnValue === "ok" ? (input ? i.value : true) : null);
+          d.showModal();
+          if (input) i.select();
+        });
+      }
+
+      /* =====================================================================
+         2. UTILIDADES DE FORMATO Y RETROALIMENTACIÓN
+         ===================================================================== */
+      const currencyFormatter = new Intl.NumberFormat("es-MX", {
+        style: "currency",
+        currency: "MXN",
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+
+      function formatCents(cents) {
+        return currencyFormatter.format(cents / 100);
+      }
+
+      function formatDenomLabel(cents) {
+        return cents % 100 === 0
+          ? "$" + (cents / 100).toLocaleString("es-MX")
+          : "$" + (cents / 100).toFixed(2);
+      }
+
+      function haptic() {
+        if (navigator.vibrate) navigator.vibrate(12);
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove("show"), 2300);
+      }
+
+      /* =====================================================================
+         3. RENDERIZADO DE CONTEO Y CÁLCULO EN TIEMPO REAL
+         ===================================================================== */
+      function sortDenominations() {
+        state.denominations.sort((a, b) => {
+          if (a.type !== b.type) return a.type === "billete" ? -1 : 1;
+          return b.cents - a.cents;
+        });
+      }
+
+      /* Orden solo de visualización (no altera el orden de datos usado por el algoritmo de corte) */
+      function displayList(items) {
+        if (state.sortBy === "manual") {
+          const idx = new Map(state.manual.map((id, i) => [id, i]));
+          const rank = d => (idx.has(d.id) ? idx.get(d.id) : 1e6);
+          return items.slice().sort((a, b) => (rank(a) - rank(b)) || (b.cents - a.cents));
+        }
+        const dir = state.order === "asc" ? 1 : -1;
+        const key = d => {
+          const q = state.counts[d.id] || 0;
+          return state.sortBy === "cantidad" ? q : state.sortBy === "subtotal" ? d.cents * q : d.cents;
+        };
+        return items.slice().sort((a, b) => ((key(a) - key(b)) * dir) || (b.cents - a.cents));
+      }
+
+      function syncSortControls() {
+        $("ordenCriterio").value = state.sortBy;
+        $("btnOrden").textContent = state.order === "asc" ? "↑ Menor a mayor" : "↓ Mayor a menor";
+        $("btnOrden").disabled = state.sortBy === "manual";
+      }
+
+      function renderDenominations() {
+        sortDenominations();
+        syncSortControls();
+        const container = document.getElementById("contenedorDenominaciones");
+        container.innerHTML = "";
+
+        const groups = state.secOrder.map(type => ({ type, title: state.sections[type].title, color: state.sections[type].color }));
+
+        groups.forEach(group => {
+          const items = displayList(state.denominations.filter(d => d.type === group.type));
+          if (items.length === 0) return;
+
+          const groupTotalCents = items.reduce((acc, d) => acc + d.cents * (state.counts[d.id] || 0), 0);
+          const wrap = document.createElement("div");
+          wrap.className = "sec-group"; wrap.dataset.type = group.type;
+          const header = document.createElement("div");
+          header.className = "section-label" + (group.color ? " has-color" : "");
+          if (group.color) header.style.setProperty("--dc", group.color);
+          header.innerHTML = `<span class="sec-name"><button type="button" class="drag-h" data-sec-handle aria-label="Arrastrar sección ${escapeHtml(group.title)}">⠿</button>${escapeHtml(group.title)} <button type="button" class="icon-btn" data-sec-move="-1" aria-label="Subir sección">▲</button><button type="button" class="icon-btn" data-sec-move="1" aria-label="Bajar sección">▼</button> <button type="button" class="icon-btn" data-edit-sec="${group.type}" aria-label="Editar sección ${escapeHtml(group.title)}">✎</button></span><span id="sub-${group.type}">${formatCents(groupTotalCents)}</span>`;
+          header.querySelector("[data-edit-sec]").addEventListener("click", () => {
+            switchTab("ajustes");
+            $("panelSecciones").scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+          const sIdx = state.secOrder.indexOf(group.type);
+          header.querySelectorAll("[data-sec-move]").forEach(b => {
+            const dir = Number(b.dataset.secMove);
+            b.disabled = (dir < 0 && sIdx === 0) || (dir > 0 && sIdx === state.secOrder.length - 1);
+            b.addEventListener("click", () => {
+              const a = state.secOrder, k = a.indexOf(group.type), t = k + dir;
+              if (t < 0 || t >= a.length) return;
+              [a[k], a[t]] = [a[t], a[k]];
+              saveState(); renderDenominations(); haptic();
+            });
+          });
+          wrap.appendChild(header);
+
+          const list = document.createElement("div");
+          list.className = "denom-list";
+
+          items.forEach(denom => {
+            const qty = state.counts[denom.id] || 0;
+            const subtotal = denom.cents * qty;
+
+            const card = document.createElement("div");
+            card.className = `denom-card ${qty > 0 ? "has-qty" : ""}${denom.color ? " has-color" : ""}`;
+            if (denom.color) card.style.setProperty("--dc", denom.color);
+            card.dataset.id = denom.id;
+
+            card.innerHTML = `
+              <div class="denom-top">
+                <div class="denom-info">
+                  <button type="button" class="drag-h" data-card-handle aria-label="Arrastrar ${formatDenomLabel(denom.cents)}">⠿</button>
+                  <span class="badge-type ${denom.type}">${denom.type === "billete" ? "Billete" : "Moneda"}</span>
+                  <span class="denom-value">${formatDenomLabel(denom.cents)}</span>
+                </div>
+                <span class="denom-subtotal ${qty === 0 ? "zero" : ""}" id="sub-item-${denom.id}">${formatCents(subtotal)}</span>
+              </div>
+              <div class="denom-controls">
+                <button type="button" class="step-btn" data-action="delta" data-delta="-5" aria-label="Restar 5">-5</button>
+                <button type="button" class="step-btn" data-action="delta" data-delta="-1" aria-label="Restar 1">-1</button>
+                <input type="number" class="qty-input" inputmode="numeric" pattern="[0-9]*" min="0" value="${qty === 0 ? "" : qty}" placeholder="0" aria-label="Cantidad de ${formatDenomLabel(denom.cents)}" />
+                <button type="button" class="step-btn" data-action="delta" data-delta="1" aria-label="Sumar 1">+1</button>
+                <button type="button" class="step-btn" data-action="delta" data-delta="5" aria-label="Sumar 5">+5</button>
+              </div>
+            `;
+
+            // Eventos táctiles
+            card.querySelectorAll(".step-btn").forEach(btn => {
+              btn.addEventListener("click", () => {
+                const delta = parseInt(btn.dataset.delta, 10);
+                const current = state.counts[denom.id] || 0;
+                const next = Math.max(0, current + delta);
+                updateCount(denom.id, next, card);
+                haptic();
+              });
+            });
+
+            const input = card.querySelector(".qty-input");
+            input.addEventListener("input", (e) => {
+              const rawVal = e.target.value.replace(/[^0-9]/g, "");
+              const next = rawVal === "" ? 0 : parseInt(rawVal, 10);
+              updateCount(denom.id, next, card, true);
+            });
+
+            input.addEventListener("focus", () => input.select());
+
+            list.appendChild(card);
+          });
+
+          wrap.appendChild(list);
+          container.appendChild(wrap);
+        });
+
+        updateTotals();
+      }
+
+      function updateCount(id, qty, cardEl, fromInput = false) {
+        if (Number.isNaN(qty) || qty < 0) qty = 0;
+        if (qty > MAX_QTY) { qty = MAX_QTY; fromInput = false; showToast("Máximo " + MAX_QTY.toLocaleString("es-MX") + " piezas"); }
+        qty = Math.floor(qty);
+        if (qty <= 0) {
+          delete state.counts[id];
+        } else {
+          state.counts[id] = qty;
+        }
+
+        const denom = state.denominations.find(d => d.id === id);
+        if (denom && cardEl) {
+          const subtotal = denom.cents * qty;
+          const subEl = cardEl.querySelector(`#sub-item-${id}`);
+          subEl.textContent = formatCents(subtotal);
+          subEl.classList.toggle("zero", qty === 0);
+          cardEl.classList.toggle("has-qty", qty > 0);
+          if (!fromInput) {
+            cardEl.querySelector(".qty-input").value = qty === 0 ? "" : qty;
+          }
+        }
+
+        updateTotals();
+        saveState();
+      }
+
+      function getTotals() {
+        let totalCents = 0;
+        let billCents = 0;
+        let coinCents = 0;
+        let billCount = 0;
+        let coinCount = 0;
+
+        state.denominations.forEach(d => {
+          const qty = state.counts[d.id] || 0;
+          const sub = d.cents * qty;
+          totalCents += sub;
+          if (d.type === "billete") {
+            billCents += sub;
+            billCount += qty;
+          } else {
+            coinCents += sub;
+            coinCount += qty;
+          }
+        });
+
+        return { totalCents, billCents, coinCents, billCount, coinCount };
+      }
+
+      function updateTotals() {
+        const t = getTotals();
+        document.getElementById("totalGlobal").textContent = formatCents(t.totalCents);
+        document.getElementById("resumenPiezas").textContent = `${t.billCount} billetes · ${t.coinCount} monedas`;
+
+        const subBillete = document.getElementById("sub-billete");
+        const subMoneda = document.getElementById("sub-moneda");
+        if (subBillete) subBillete.textContent = formatCents(t.billCents);
+        if (subMoneda) subMoneda.textContent = formatCents(t.coinCents);
+        updateDiff();
+      }
+
+      /* =====================================================================
+         4. ALGORITMO DE DESGLOSE AUTOMÁTICO (META / CORTE)
+         Programación dinámica acotada por inventario real disponible
+         ===================================================================== */
+      function computeTargetBreakdown(targetCents) {
+        const available = state.denominations
+          .map(d => ({ ...d, qty: state.counts[d.id] || 0 }))
+          .filter(d => d.qty > 0)
+          .sort((a, b) => b.cents - a.cents);
+
+        const totalAvailableCents = available.reduce((s, d) => s + d.cents * d.qty, 0);
+        if (targetCents > totalAvailableCents) {
+          return { status: "insufficient_total", missingCents: targetCents - totalAvailableCents };
+        }
+
+        const gcd = (a, b) => (b === 0 ? a : gcd(b, a % b));
+        const unit = available.reduce((g, d) => gcd(g, d.cents), 0);
+        const T = Math.floor(targetCents / unit), W = T + 1, n = available.length;
+        if (n * W > 8e6) return { status: "too_large" };
+
+        /* DP acotada de mínimo de piezas. Por cada denominación se usa mínimo con ventana deslizante
+           (cola monótona) por clase de residuo: O(T) en vez de O(T·cantidad). Una tabla de decisión por denominación. */
+        const INF = 1e9, HALF = 5e8;
+        let prev = new Int32Array(W).fill(INF); prev[0] = 0;
+        const picks = [], av = new Int32Array(W), dq = new Int32Array(W);
+        for (let i = 0; i < n; i++) {
+          const w = available[i].cents / unit, q = available[i].qty;
+          const cur = new Int32Array(W).fill(INF), pick = new Int32Array(W);
+          for (let r = 0; r < w && r < W; r++) {
+            const cnt = Math.floor((T - r) / w) + 1;
+            let head = 0, tail = 0;
+            for (let j = 0; j < cnt; j++) {
+              av[j] = prev[r + j * w] - j;
+              while (tail > head && av[dq[tail - 1]] >= av[j]) tail--;
+              dq[tail++] = j;
+              while (dq[head] < j - q) head++;
+              const m = dq[head];
+              if (av[m] < HALF) { cur[r + j * w] = j + av[m]; pick[r + j * w] = j - m; }
+            }
+          }
+          picks.push(pick); prev = cur;
+        }
+
+        if (targetCents % unit !== 0 || prev[T] >= INF) {
+          let best = Math.min(T, W - 1);
+          while (best > 0 && prev[best] >= INF) best--;
+          return { status: "no_exact_change", closestCents: best * unit };
+        }
+
+        const picked = [];
+        let s = T;
+        for (let i = n - 1; i >= 0; i--) {
+          const k = picks[i][s];
+          if (k > 0) {
+            const it = available[i];
+            picked.push({ id: it.id, cents: it.cents, type: it.type, qty: k, subtotalCents: it.cents * k });
+            s -= k * (it.cents / unit);
+          }
+        }
+        // Verificación de invariantes (suma exacta y sin exceder inventario)
+        const sum = picked.reduce((a, i) => a + i.subtotalCents, 0);
+        if (s !== 0 || sum !== targetCents || picked.some(i => i.qty > (state.counts[i.id] || 0))) return { status: "error" };
+        picked.sort((a, b) => b.cents - a.cents);
+        return { status: "exact", targetCents, remainingCents: totalAvailableCents - targetCents, items: picked };
+      }
+
+      function renderCorteResult(res) {
+        const box = $("resultadoCorte");
+        lastComputedCorte = null;
+        const msg = (cls, t, p, extra = "") => { box.innerHTML = `<div class="result-box ${cls}"><strong>${t}</strong><p class="note">${p}</p>${extra}</div>`; };
+
+        if (res.status === "insufficient_total") return msg("err", "Efectivo insuficiente en caja", `Faltan <strong>${formatCents(res.missingCents)}</strong> para cubrir el monto solicitado.`);
+        if (res.status === "error") return msg("err", "Error de verificación interna", "El cálculo no pasó la comprobación. Recalcula o exporta un respaldo y repórtalo.");
+        if (res.status === "too_large") return msg("warn", "Monto demasiado grande para calcular", "Usa un monto menor o quita denominaciones muy pequeñas.");
+        if (res.status === "no_exact_change") {
+          msg("warn", "No hay cambio exacto con las piezas actuales",
+            `Lo máximo que se puede reunir de forma exacta por debajo es <strong>${formatCents(res.closestCents)}</strong>.`,
+            res.closestCents > 0 ? `<button class="btn btn-sm" id="btnUsarCercano" style="width:100%;margin-top:10px">Usar ${formatCents(res.closestCents)}</button>` : "");
+          const b = $("btnUsarCercano");
+          if (b) b.addEventListener("click", () => renderCorteResult(computeTargetBreakdown(res.closestCents)));
+          return;
+        }
+
+        lastComputedCorte = res;
+        const rowsHtml = res.items.map(item => `
+          <div class="breakdown-row">
+            <span><strong>${item.qty} ×</strong> ${formatDenomLabel(item.cents)} (${item.type})</span>
+            <strong>${formatCents(item.subtotalCents)}</strong>
+          </div>`).join("");
+        box.innerHTML = `
+          <div class="result-box ok">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <strong style="color:var(--accent);">Desglose exacto: ${formatCents(res.targetCents)}</strong>
+              <span style="font-size:0.8rem; color:var(--text-secondary);">Quedan: ${formatCents(res.remainingCents)}</span>
+            </div>
+            ${rowsHtml}
+            <button class="btn btn-danger btn-sm" id="btnDescontarCorte" style="width:100%; margin-top:12px;">Descontar este retiro de la caja actual</button>
+          </div>`;
+
+        $("btnDescontarCorte").addEventListener("click", () => {
+          const r = lastComputedCorte;
+          if (!r) return;
+          if (r.items.some(i => (state.counts[i.id] || 0) < i.qty)) { showToast("El conteo cambió: recalcula el desglose"); lastComputedCorte = null; return; }
+          pushUndo();
+          r.items.forEach(i => {
+            const next = state.counts[i.id] - i.qty;
+            if (next <= 0) delete state.counts[i.id]; else state.counts[i.id] = next;
+          });
+          saveState();
+          renderDenominations();
+          box.innerHTML = `<div class="result-box ok"><strong>Retiro descontado de caja correctamente.</strong></div>`;
+          lastComputedCorte = null;
+          haptic();
+          showToast("Descontado. Puedes deshacer en Conteo");
+        });
+      }
+
+      /* =====================================================================
+         5. HISTORIAL DE CORTES Y REPORTES
+         ===================================================================== */
+      function buildSummaryText(snapshot, note = "", dateStr = "") {
+        const lines = [];
+        lines.push(`ARQUEO DE CAJA ${dateStr ? "— " + dateStr : ""}`);
+        if (note) lines.push(`Nota: ${note}`);
+        lines.push("------------------------------");
+        snapshot.items.forEach(item => {
+          lines.push(`${item.qty} x ${formatDenomLabel(item.cents)} (${item.type}) = ${formatCents(item.subtotalCents)}`);
+        });
+        lines.push("------------------------------");
+        lines.push(`TOTAL: ${formatCents(snapshot.totalCents)}`);
+        const di = diffInfo(snapshot.totalCents, snapshot.expectedCents);
+        if (di) { lines.push(`ESPERADO: ${formatCents(snapshot.expectedCents)}`); lines.push(di.text.toUpperCase()); }
+        return lines.join("\n");
+      }
+
+      function renderHistory() {
+        const list = document.getElementById("listaHistorial");
+        if (state.history.length === 0) {
+          list.innerHTML = `<div class="panel"><p class="desc" style="margin:0;">Aún no hay cortes guardados. Realiza un conteo y presiona <strong>Guardar corte</strong>.</p></div>`;
+          return;
+        }
+
+        list.innerHTML = state.history.map((entry, idx) => {
+          const summary = entry.items.map(i => `${i.qty}×${formatDenomLabel(i.cents)}`).join(", ");
+          return `
+            <div class="history-card">
+              <div class="history-header">
+                <div>
+                  <div class="history-title">${escapeHtml(entry.note || "Corte de caja")}</div>
+                  <div class="history-date">${escapeHtml(entry.date)}</div>
+                </div>
+                <div class="history-total">${formatCents(entry.totalCents)}</div>
+              </div>
+              <div class="history-detail">${summary || "Sin piezas"}${(() => { const di = diffInfo(entry.totalCents, entry.expectedCents); return di ? `<br><strong>${di.text}</strong>` : ""; })()}</div>
+              <div class="history-actions">
+                <button class="btn btn-sm" data-hist-copy="${idx}">Copiar ticket</button>
+                <button class="btn btn-sm" data-hist-load="${idx}">Cargar en conteo</button>
+                <button class="btn btn-danger btn-sm" data-hist-del="${idx}">Eliminar</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        list.querySelectorAll("[data-hist-copy]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const entry = state.history[parseInt(btn.dataset.histCopy, 10)];
+            copyText(buildSummaryText(entry, entry.note, entry.date));
+          });
+        });
+
+        list.querySelectorAll("[data-hist-load]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const entry = state.history[parseInt(btn.dataset.histLoad, 10)];
+            pushUndo();
+            const newCounts = {};
+            entry.items.forEach(i => {
+              if (state.denominations.some(d => d.id === i.id)) {
+                newCounts[i.id] = i.qty;
+              }
+            });
+            state.counts = newCounts;
+            saveState();
+            renderDenominations();
+            switchTab("conteo");
+            showToast("Conteo restaurado en pantalla");
+          });
+        });
+
+        list.querySelectorAll("[data-hist-del]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const idx = parseInt(btn.dataset.histDel, 10);
+            state.history.splice(idx, 1);
+            saveState();
+            renderHistory();
+            showToast("Registro eliminado");
+          });
+        });
+      }
+
+      /* =====================================================================
+         6. PERSONALIZACIÓN DE DENOMINACIONES
+         ===================================================================== */
+      function renderConfigDenominations() {
+        sortDenominations();
+        renderSectionsEditor();
+        const container = document.getElementById("listaConfigDenom");
+        const cfgList = [...displayList(state.denominations.filter(d => d.type === "billete")), ...displayList(state.denominations.filter(d => d.type === "moneda"))];
+        container.innerHTML = cfgList.map(d => `
+          <div class="config-item">
+            <div>
+              <strong>${formatDenomLabel(d.cents)}</strong>
+              <span class="badge-type ${d.type}" style="margin-left:6px;">${escapeHtml(state.sections[d.type].title)}</span>
+            </div>
+            <div class="cfg-right">
+              <input type="color" class="color-input${d.color ? "" : " empty"}" data-color-denom="${escapeHtml(d.id)}" value="${d.color || "#94a3b8"}" aria-label="Color de ${formatDenomLabel(d.cents)}" />
+              <button class="icon-btn" data-clear-color="${escapeHtml(d.id)}" aria-label="Quitar color" ${d.color ? "" : "hidden"}>✕</button>
+              <button class="btn btn-danger btn-sm" data-del-denom="${escapeHtml(d.id)}">Quitar</button>
+            </div>
+          </div>
+        `).join("");
+
+        container.querySelectorAll("[data-color-denom]").forEach(inp => {
+          inp.addEventListener("input", () => {
+            const d = state.denominations.find(x => x.id === inp.dataset.colorDenom);
+            if (!d) return;
+            d.color = cleanColor(inp.value);
+            inp.classList.remove("empty");
+            const clr = inp.parentElement.querySelector("[data-clear-color]"); if (clr) clr.hidden = false;
+            saveState(); renderDenominations();
+          });
+        });
+        container.querySelectorAll("[data-clear-color]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const d = state.denominations.find(x => x.id === btn.dataset.clearColor);
+            if (!d) return;
+            d.color = null; saveState(); renderConfigDenominations(); renderDenominations();
+          });
+        });
+
+        container.querySelectorAll("[data-del-denom]").forEach(btn => {
+          btn.addEventListener("click", async () => {
+            if (state.denominations.length <= 1) { showToast("Debe existir al menos una denominación"); return; }
+            const id = btn.dataset.delDenom;
+            if ((state.counts[id] || 0) > 0 && !(await ask({ msg: "Esa denominación tiene piezas contadas y se perderán. ¿Quitarla?", ok: "Quitar", danger: true }))) return;
+            state.denominations = state.denominations.filter(d => d.id !== id);
+            delete state.counts[id];
+            saveState();
+            renderConfigDenominations();
+            renderDenominations();
+            showToast("Denominación eliminada");
+          });
+        });
+      }
+
+      function renderSectionsEditor() {
+        const box = $("listaSecciones"); if (!box) return;
+        box.innerHTML = ["billete", "moneda"].map(t => {
+          const sec = state.sections[t];
+          return `<div class="edit-row">
+            <input type="text" class="input-field" maxlength="30" data-sec-title="${t}" value="${escapeHtml(sec.title)}" placeholder="${DEFAULT_SECTIONS[t].title}" aria-label="Nombre de la sección ${DEFAULT_SECTIONS[t].title}" />
+            <input type="color" class="color-input${sec.color ? "" : " empty"}" data-sec-color="${t}" value="${sec.color || "#94a3b8"}" aria-label="Color de la sección ${escapeHtml(sec.title)}" />
+            <button class="icon-btn" data-sec-clear="${t}" aria-label="Quitar color de sección" ${sec.color ? "" : "hidden"}>✕</button>
+          </div>`;
+        }).join("");
+        box.querySelectorAll("[data-sec-title]").forEach(inp => {
+          inp.addEventListener("input", () => {
+            const t = inp.dataset.secTitle;
+            state.sections[t].title = inp.value.trim().slice(0, 30) || DEFAULT_SECTIONS[t].title;
+            saveState(); renderDenominations();
+          });
+        });
+        box.querySelectorAll("[data-sec-color]").forEach(inp => {
+          inp.addEventListener("input", () => {
+            state.sections[inp.dataset.secColor].color = cleanColor(inp.value);
+            inp.classList.remove("empty");
+            const clr = inp.parentElement.querySelector("[data-sec-clear]"); if (clr) clr.hidden = false;
+            saveState(); renderDenominations();
+          });
+        });
+        box.querySelectorAll("[data-sec-clear]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            state.sections[btn.dataset.secClear].color = null;
+            saveState(); renderSectionsEditor(); renderDenominations();
+          });
+        });
+      }
+
+      /* =====================================================================
+         7. NAVEGACIÓN Y EVENTOS GLOBALES
+         ===================================================================== */
+      function switchTab(tabName) {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+        document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === `view-${tabName}`));
+        if (tabName === "historial") renderHistory();
+        if (tabName === "ajustes") renderConfigDenominations();
+      }
+
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+      });
+
+      document.getElementById("btnLimpiar").addEventListener("click", () => {
+        if (Object.keys(state.counts).length === 0) return;
+        pushUndo();
+        state.counts = {};
+        saveState();
+        renderDenominations();
+        haptic();
+        showToast("Conteo reiniciado a $0.00");
+      });
+
+      document.getElementById("btnCopiarResumen").addEventListener("click", () => {
+        const snapshot = createCurrentSnapshot();
+        if (snapshot.items.length === 0) {
+          showToast("No hay cantidades para copiar");
+          return;
+        }
+        const now = new Date().toLocaleString("es-MX", { dateStyle: "short", timeStyle: "short" });
+        copyText(buildSummaryText(snapshot, "", now));
+      });
+
+      document.querySelectorAll(".preset-meta").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.getElementById("inputMeta").value = btn.dataset.val;
+          document.getElementById("btnCalcularCorte").click();
+        });
+      });
+
+      $("btnCalcularCorte").addEventListener("click", () => {
+        const v = parseMoney($("inputMeta").value);
+        if (v === null || v <= 0) { showToast("Monto inválido (máx. 2 decimales)"); return; }
+        const total = getTotals().totalCents;
+        let target = v;
+        if ($("modoCorte").value === "dejar") {
+          if (v >= total) {
+            lastComputedCorte = null;
+            $("resultadoCorte").innerHTML = `<div class="result-box warn"><strong>Sin excedente que retirar</strong><p class="note">La caja (${formatCents(total)}) no supera el fondo a dejar.</p></div>`;
+            return;
+          }
+          target = total - v;
+        }
+        renderCorteResult(computeTargetBreakdown(target));
+        haptic();
+      });
+
+      $("btnGuardarCorte").addEventListener("click", async () => {
+        const snap = createCurrentSnapshot();
+        if (snap.totalCents === 0) { showToast("Ingresa al menos una cantidad antes de guardar"); return; }
+        const note = await ask({ msg: "Nota o turno para este corte (opcional):", input: true, def: "Corte de turno", ok: "Guardar" });
+        if (note === null) return;
+        const now = new Date();
+        state.history.unshift({
+          id: now.getTime(), iso: now.toISOString(),
+          date: now.toLocaleString("es-MX", { dateStyle: "medium", timeStyle: "short" }),
+          note: note.trim().slice(0, 80) || "Corte de caja",
+          totalCents: snap.totalCents, expectedCents: snap.expectedCents, items: snap.items
+        });
+        if (state.history.length > MAX_HISTORY) state.history.length = MAX_HISTORY;
+        saveState();
+        haptic();
+        showToast("Corte guardado en historial");
+      });
+
+      $("btnBorrarHistorial").addEventListener("click", async () => {
+        if (state.history.length === 0) return;
+        if (await ask({ msg: "¿Eliminar todo el historial de cortes guardados?", ok: "Eliminar", danger: true })) {
+          state.history = [];
+          saveState();
+          renderHistory();
+          showToast("Historial vaciado");
+        }
+      });
+
+      $("btnAgregarDenom").addEventListener("click", () => {
+        const cents = parseMoney($("nuevoValor").value);
+        const type = $("nuevoTipo").value;
+        if (cents === null || cents <= 0 || cents > MAX_DENOM) { showToast("Valor inválido (0.01 a 1,000,000; 2 decimales)"); return; }
+        if (state.denominations.length >= MAX_DENOMS) { showToast("Máximo " + MAX_DENOMS + " denominaciones"); return; }
+        if (state.denominations.some(d => d.cents === cents && d.type === type)) { showToast("Esa denominación ya existe"); return; }
+        state.denominations.push({ id: "custom_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), cents, type });
+        $("nuevoValor").value = "";
+        saveState();
+        renderConfigDenominations();
+        renderDenominations();
+        haptic();
+        showToast("Denominación añadida");
+      });
+
+      $("ordenCriterio").addEventListener("change", () => {
+        state.sortBy = ["valor", "cantidad", "subtotal", "manual"].includes($("ordenCriterio").value) ? $("ordenCriterio").value : "valor";
+        saveState(); renderDenominations();
+      });
+      $("btnOrden").addEventListener("click", () => {
+        state.order = state.order === "asc" ? "desc" : "asc";
+        saveState(); renderDenominations(); haptic();
+      });
+
+      $("btnPaleta").addEventListener("click", () => {
+        state.denominations.forEach(d => { if (SUGGESTED_COLORS[d.id]) d.color = SUGGESTED_COLORS[d.id]; });
+        state.sections.billete.color = "#10b981"; state.sections.moneda.color = "#eab308";
+        saveState(); renderConfigDenominations(); renderDenominations();
+        showToast("Paleta sugerida aplicada");
+      });
+      $("btnQuitarColores").addEventListener("click", () => {
+        state.denominations.forEach(d => { d.color = null; });
+        state.sections.billete.color = null; state.sections.moneda.color = null;
+        saveState(); renderConfigDenominations(); renderDenominations();
+        showToast("Colores quitados");
+      });
+
+      $("btnRestaurarMX").addEventListener("click", async () => {
+        if (!(await ask({ msg: "Se restauran las denominaciones oficiales MX y se quitan las personalizadas. ¿Continuar?", ok: "Restaurar", danger: true }))) return;
+        state = sanitizeState({ ...state, denominations: structuredClone(DEFAULT_DENOMINATIONS) });
+        saveState();
+        renderConfigDenominations();
+        renderDenominations();
+        showToast("Denominaciones oficiales MX restauradas");
+      });
+
+      function createCurrentSnapshot() {
+        const items = [];
+        let totalCents = 0;
+        sortDenominations();
+        state.denominations.forEach(d => {
+          const qty = state.counts[d.id] || 0;
+          if (qty > 0) {
+            const sub = d.cents * qty;
+            totalCents += sub;
+            items.push({ id: d.id, cents: d.cents, type: d.type, qty, subtotalCents: sub });
+          }
+        });
+        return { totalCents, items, expectedCents: state.expectedCents };
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast("Resumen copiado al portapapeles"));
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          showToast("Resumen copiado");
+        }
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, m => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        }[m]));
+      }
+
+      /* =====================================================================
+         8. BOOTSTRAP PWA OFFLINE-FIRST (MANIFEST + SERVICE WORKER INLINE)
+         ===================================================================== */
+      function download(name, text, type) {
+        const u = URL.createObjectURL(new Blob([text], { type }));
+        const a = document.createElement("a");
+        a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(u), 4000);
+      }
+      const stamp = () => new Date().toISOString().slice(0, 10);
+
+      $("btnExportJson").addEventListener("click", () => {
+        download(`arqueo-mx-respaldo-${stamp()}.json`, JSON.stringify(state), "application/json");
+        showToast("Respaldo exportado");
+      });
+
+      $("btnExportCsv").addEventListener("click", () => {
+        if (!state.history.length) { showToast("No hay historial para exportar"); return; }
+        const q = v => { v = String(v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+        const rows = ["fecha,nota,total,esperado,diferencia"];
+        state.history.forEach(h => rows.push([
+          q(h.iso || h.date), q(h.note), centsPlain(h.totalCents),
+          h.expectedCents == null ? "" : centsPlain(h.expectedCents),
+          h.expectedCents == null ? "" : centsPlain(h.totalCents - h.expectedCents)
+        ].join(",")));
+        download(`arqueo-mx-historial-${stamp()}.csv`, "\ufeff" + rows.join("\r\n"), "text/csv");
+      });
+
+      $("btnImportJson").addEventListener("click", () => $("fileImport").click());
+      $("fileImport").addEventListener("change", async e => {
+        const f = e.target.files[0]; e.target.value = "";
+        if (!f) return;
+        if (f.size > 5e6) { showToast("Archivo demasiado grande"); return; }
+        let data;
+        try { data = JSON.parse(await f.text()); } catch (_) { showToast("Archivo no válido"); return; }
+        if (!data || !Array.isArray(data.denominations)) { showToast("No es un respaldo de Arqueo MX"); return; }
+        if (!(await ask({ msg: "Esto reemplazará tus datos actuales con el respaldo. ¿Continuar?", ok: "Importar", danger: true }))) return;
+        state = sanitizeState(data);
+        saveState();
+        syncExpectedInput();
+        renderDenominations(); renderConfigDenominations(); renderHistory();
+        showToast("Respaldo importado");
+      });
+
+      $("btnDeshacer").addEventListener("click", () => {
+        if (!undoCounts) return;
+        state.counts = undoCounts; undoCounts = null;
+        $("btnDeshacer").hidden = true;
+        saveState(); renderDenominations();
+        showToast("Acción deshecha");
+      });
+
+      function syncExpectedInput() { $("inputEsperado").value = state.expectedCents == null ? "" : centsPlain(state.expectedCents); }
+      $("inputEsperado").addEventListener("input", () => {
+        const v = $("inputEsperado").value.trim();
+        state.expectedCents = v === "" ? null : parseMoney(v);
+        saveState(); updateDiff();
+      });
+
+      $("dlgNo").addEventListener("click", () => $("dlg").close("cancel"));
+
+      // Sincroniza si la app está abierta en otra pestaña/ventana
+      window.addEventListener("storage", e => {
+        if (e.key !== STORAGE_KEY) return;
+        state = loadState(); syncExpectedInput(); renderDenominations();
+      });
+
+      /* =====================================================================
+         8. BOOTSTRAP PWA OFFLINE-FIRST (archivos reales: manifest + sw.js)
+         ===================================================================== */
+/* =====================================================================
+         9. REORDENAMIENTO TÁCTIL (Pointer Events) — secciones y denominaciones
+         ===================================================================== */
+      function initSortable(root) {
+        root.addEventListener("pointerdown", e => {
+          const sh = e.target.closest("[data-sec-handle]"), h = sh || e.target.closest("[data-card-handle]");
+          if (!h || (e.pointerType === "mouse" && e.button !== 0)) return;
+          const item = h.closest(sh ? ".sec-group" : ".denom-card");
+          const parent = item && item.parentElement;
+          if (!parent) return;
+          e.preventDefault();
+          let startY = e.clientY, py = e.clientY, raf = 0, on = true;
+          const hdr = document.querySelector("header"), ftr = document.querySelector(".footer-bar");
+          const orderOf = () => Array.from(parent.children).map(c => c.dataset.id || c.dataset.type).join("|");
+          const before = orderOf();
+          item.classList.add("dragging"); haptic();
+          const apply = () => { item.style.transform = `translateY(${py - startY}px)`; };
+          const reorder = () => {
+            for (let guard = 0; guard < 20; guard++) {
+              const r = item.getBoundingClientRect(), mid = r.top + r.height / 2;
+              const prv = item.previousElementSibling, nxt = item.nextElementSibling;
+              let target = null, ahead = false;
+              if (prv) { const b = prv.getBoundingClientRect(); if (mid < b.top + b.height / 2) target = prv; }
+              if (!target && nxt) { const b = nxt.getBoundingClientRect(); if (mid > b.top + b.height / 2) { target = nxt; ahead = true; } }
+              if (!target) break;
+              const visTop = r.top;
+              parent.insertBefore(item, ahead ? target.nextElementSibling : target);
+              item.style.transform = "none";
+              startY = py - (visTop - item.getBoundingClientRect().top);
+              apply();
+            }
+          };
+          const tick = () => {
+            if (!on) return;
+            const top = hdr.getBoundingClientRect().bottom + 40, bot = ftr.getBoundingClientRect().top - 40;
+            let sp = 0;
+            if (py < top) sp = -Math.min(18, (top - py) / 4 + 4); else if (py > bot) sp = Math.min(18, (py - bot) / 4 + 4);
+            if (sp) { const y0 = window.scrollY; window.scrollBy(0, sp); const moved = window.scrollY - y0; if (moved) { startY -= moved; apply(); reorder(); } }
+            raf = requestAnimationFrame(tick);
+          };
+          const move = ev => { py = ev.clientY; apply(); reorder(); };
+          const end = () => {
+            on = false; cancelAnimationFrame(raf);
+            window.removeEventListener("pointermove", move);
+            window.removeEventListener("pointerup", end);
+            window.removeEventListener("pointercancel", end);
+            item.classList.remove("dragging"); item.style.transform = "";
+            if (orderOf() === before) return;
+            if (sh) state.secOrder = Array.from(parent.children).map(c => c.dataset.type);
+            else { state.manual = Array.from(root.querySelectorAll(".denom-card")).map(c => c.dataset.id); state.sortBy = "manual"; syncSortControls(); }
+            saveState(); haptic(); showToast("Orden guardado");
+          };
+          window.addEventListener("pointermove", move);
+          window.addEventListener("pointerup", end);
+          window.addEventListener("pointercancel", end);
+          apply(); raf = requestAnimationFrame(tick);
+        });
+      }
+      initSortable($("contenedorDenominaciones"));
+
+      /* =====================================================================
+         10. CONTEO POR VOZ — parser de español (números en palabras o dígitos) + reconocimiento
+         ===================================================================== */
+      const UN = { cero:0, un:1, uno:1, una:1, dos:2, tres:3, cuatro:4, cinco:5, seis:6, siete:7, ocho:8, nueve:9, diez:10, once:11, doce:12, trece:13, catorce:14, quince:15,
+        dieciseis:16, diecisiete:17, dieciocho:18, diecinueve:19, veinte:20, veintiun:21, veintiuno:21, veintiuna:21, veintidos:22, veintitres:23, veinticuatro:24, veinticinco:25,
+        veintiseis:26, veintisiete:27, veintiocho:28, veintinueve:29, treinta:30, cuarenta:40, cincuenta:50, sesenta:60, setenta:70, ochenta:80, noventa:90, cien:100, ciento:100,
+        doscientos:200, doscientas:200, trescientos:300, trescientas:300, cuatrocientos:400, cuatrocientas:400, quinientos:500, quinientas:500, seiscientos:600, seiscientas:600,
+        setecientos:700, setecientas:700, ochocientos:800, ochocientas:800, novecientos:900, novecientas:900 };
+
+      function normSpeech(raw) {
+        return String(raw).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+          .replace(/\$/g, " ").replace(/(\d),(\d{3})(?!\d)/g, "$1$2").replace(/(\d),(\d{1,2})(?!\d)/g, "$1.$2")
+          .replace(/[^a-z0-9.\s]/g, " ").replace(/(\D)\.(?!\d)/g, "$1 ").replace(/\s+/g, " ").trim();
+      }
+
+      function wordsToDigits(text) {
+        const tk = text.split(" ").filter(Boolean), out = [];
+        const isTens = w => w in UN && UN[w] >= 30 && UN[w] < 100 && UN[w] % 10 === 0;
+        let i = 0;
+        while (i < tk.length) {
+          if (tk[i] in UN || tk[i] === "mil") {
+            let total = 0, cur = 0, j = i;
+            while (j < tk.length) {
+              const w = tk[j];
+              if (w === "mil") { cur = (cur || 1) * 1000; total += cur; cur = 0; j++; }
+              else if (w in UN) { cur += UN[w]; j++; }
+              else if (w === "y" && j > i && isTens(tk[j - 1]) && (tk[j + 1] in UN) && UN[tk[j + 1]] > 0 && UN[tk[j + 1]] < 10) j++;
+              else break;
+            }
+            out.push(String(total + cur)); i = j;
+          } else { out.push(tk[i]); i++; }
+        }
+        return out.join(" ");
+      }
+
+      const VOICE_RE = /(?:\b(mas|suma|sumar|agrega|agregar|anade|aniade|quita|quitar|resta|restar|menos)\s+)?\b(\d{1,6})\s*(monedas?|billetes?|piezas?)?\s*(?:de|del)\s*(?:(monedas?|billetes?)\s*(?:de|del)?\s*)?(\d{1,6}(?:\.\d{1,2})?)\s*(pesos?|centavos?)?/g;
+
+      function resolveDenoms(valNum, unit, type) {
+        const tries = unit && unit.startsWith("cent") ? [valNum] : [valNum * 100].concat(!unit && Number.isInteger(valNum) && valNum < 100 ? [valNum] : []);
+        for (const c of tries) {
+          const cents = Math.round(c);
+          const m = state.denominations.filter(d => d.cents === cents && (!type || d.type === type));
+          if (m.length) return m;
+        }
+        return [];
+      }
+
+      function parseVoice(raw) {
+        const t = wordsToDigits(normSpeech(raw).replace(/\bmedio peso\b/g, "50 centavos"));
+        const cmds = []; let m;
+        VOICE_RE.lastIndex = 0;
+        while ((m = VOICE_RE.exec(t)) !== null) {
+          const tp = (m[4] || m[3] || ""), type = tp.startsWith("moned") ? "moneda" : tp.startsWith("bill") ? "billete" : null;
+          const val = parseFloat(m[5]);
+          cmds.push({ verb: m[1] || "", qty: parseInt(m[2], 10), val, unit: m[6] || "", type, matches: resolveDenoms(val, m[6] || "", type) });
+        }
+        return cmds;
+      }
+
+      const VOZ_ADD = /^(mas|suma|sumar|agrega|agregar|anade|aniade)$/, VOZ_SUB = /^(quita|quitar|resta|restar|menos)$/;
+      const voiceLog = [];
+      function pushLog(html, cls) {
+        voiceLog.unshift({ html, cls }); voiceLog.length = Math.min(voiceLog.length, 5);
+        $("vozLog").innerHTML = voiceLog.map(l => `<div class="vl ${l.cls}">${l.html}</div>`).join("");
+      }
+      const cardOf = id => Array.from(document.querySelectorAll(".denom-card")).find(c => c.dataset.id === id) || null;
+
+      function applyVoiceCmd(cmd, d) {
+        const cur = state.counts[d.id] || 0;
+        const op = VOZ_ADD.test(cmd.verb) ? "add" : VOZ_SUB.test(cmd.verb) ? "sub" : $("vozModo").value;
+        const next = op === "add" ? cur + cmd.qty : op === "sub" ? Math.max(0, cur - cmd.qty) : cmd.qty;
+        updateCount(d.id, next, cardOf(d.id));
+        const n = state.counts[d.id] || 0;
+        return `✔ ${op === "add" ? "+" : op === "sub" ? "−" : ""}${cmd.qty} × ${formatDenomLabel(d.cents)} (${d.type}) → ${n} pzas = <strong>${formatCents(d.cents * n)}</strong>`;
+      }
+
+      function handleSpeech(alts) {
+        if (/\bdeshacer\b/.test(normSpeech(alts[0] || ""))) { $("btnDeshacer").click(); pushLog("↶ Deshacer", "warn"); return; }
+        let best = null;
+        for (const a of alts) { const c = parseVoice(a); if (c.some(x => x.matches.length)) { best = { a, c }; break; } }
+        if (!best) {
+          pushLog(`✖ No entendí: “${escapeHtml(alts[0] || "")}”`, "err");
+          if (navigator.vibrate) navigator.vibrate([60, 40, 60]);
+          return;
+        }
+        pushUndo();
+        best.c.forEach(cmd => {
+          if (!cmd.matches.length) { pushLog(`✖ No existe denominación de ${cmd.unit.startsWith("cent") ? cmd.val + " centavos" : "$" + cmd.val}`, "err"); return; }
+          if (cmd.matches.length === 1) { pushLog(applyVoiceCmd(cmd, cmd.matches[0]), "ok"); return; }
+          const html = `¿${cmd.qty} de ${formatDenomLabel(cmd.matches[0].cents)}? Elige: ` + cmd.matches.map(d => `<button type="button" class="btn btn-sm" data-vamb="${escapeHtml(d.id)}">${d.type}</button>`).join("");
+          pushLog(html, "warn");
+          const box = $("vozLog").firstElementChild;
+          box.querySelectorAll("[data-vamb]").forEach(b => b.addEventListener("click", () => {
+            const d = state.denominations.find(x => x.id === b.dataset.vamb);
+            if (!d) return;
+            box.className = "vl ok"; box.innerHTML = applyVoiceCmd(cmd, d);
+          }));
+        });
+        haptic();
+      }
+
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      let rec = null, wantListen = false, forceOnline = false, restarts = [], processed = new Set();
+      const setVoiceUI = on => {
+        ["btnMic", "btnMicFooter"].forEach(id => { $(id).classList.toggle("rec", on); $(id).setAttribute("aria-pressed", String(on)); });
+        $("btnMic").textContent = on ? "⏹ Detener" : "🎤 Contar por voz";
+      };
+      const vozMsg = t => { $("vozEstado").textContent = t; };
+
+      async function startVoice() {
+        if (!SR) return;
+        rec = new SR();
+        rec.lang = "es-MX"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 3;
+        let modo = "Requiere internet (Chrome procesa el audio en línea).";
+        try {
+          if (!forceOnline && SR.available && "processLocally" in rec && (await SR.available({ langs: ["es-MX"], processLocally: true })) === "available") {
+            rec.processLocally = true; modo = "Reconocimiento en el dispositivo (sin internet).";
+          }
+        } catch (_) {}
+        rec.onstart = () => { processed = new Set(); setVoiceUI(true); vozMsg("Escuchando… " + modo + " Habla claro y haz una pausa entre denominaciones."); };
+        rec.onresult = e => {
+          let interim = "";
+          for (let i = e.resultIndex; i < e.results.length; i++) {
+            const r = e.results[i];
+            if (!r.isFinal) { interim += r[0].transcript; continue; }
+            if (processed.has(i)) continue;
+            processed.add(i);
+            const alts = []; for (let k = 0; k < r.length; k++) alts.push(r[k].transcript);
+            handleSpeech(alts);
+          }
+          $("vozInterim").textContent = interim ? "… " + interim : "";
+        };
+        rec.onerror = e => {
+          const er = e.error;
+          if (er === "not-allowed" || er === "service-not-allowed") { wantListen = false; vozMsg("Permiso de micrófono denegado. Actívalo en Chrome → Configuración de sitios → Micrófono."); }
+          else if (er === "network") { wantListen = false; vozMsg("Sin conexión: este navegador necesita internet para reconocer voz."); }
+          else if (er === "audio-capture") { wantListen = false; vozMsg("No se detecta micrófono."); }
+          else if (er === "language-not-supported") { forceOnline = true; }
+        };
+        rec.onend = () => {
+          $("vozInterim").textContent = "";
+          if (!wantListen) { setVoiceUI(false); return; }
+          const now = Date.now(); restarts = restarts.filter(t => now - t < 10000); restarts.push(now);
+          if (restarts.length > 6) { wantListen = false; setVoiceUI(false); vozMsg("La voz se detuvo repetidamente. Vuelve a intentarlo."); return; }
+          setTimeout(() => { if (wantListen) { try { rec.start(); } catch (_) {} } }, 250);
+        };
+        try { rec.start(); } catch (_) { wantListen = false; setVoiceUI(false); }
+      }
+      function toggleVoice() {
+        if (wantListen) { wantListen = false; try { rec.stop(); } catch (_) {} setVoiceUI(false); vozMsg("Voz detenida."); return; }
+        wantListen = true; restarts = []; startVoice();
+      }
+      if (!SR) {
+        $("btnMic").disabled = true; $("btnMicFooter").hidden = true; $("vozModo").hidden = true;
+        vozMsg("Este navegador no soporta reconocimiento de voz (por ejemplo Brave). Usa Chrome o Samsung Internet.");
+      } else {
+        $("btnMic").addEventListener("click", toggleVoice);
+        $("btnMicFooter").addEventListener("click", toggleVoice);
+      }
+      $("vozModo").value = state.voiceMode;
+      $("vozModo").addEventListener("change", () => { state.voiceMode = $("vozModo").value === "add" ? "add" : "set"; saveState(); });
+      document.addEventListener("visibilitychange", () => { if (document.hidden && wantListen) toggleVoice(); });
+
+      let deferredInstall = null, swError = "";
+      window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferredInstall = e; $("btnInstalar").hidden = false; });
+      window.addEventListener("appinstalled", () => { deferredInstall = null; $("btnInstalar").hidden = true; showToast("App instalada"); });
+      $("btnInstalar").addEventListener("click", async () => {
+        if (!deferredInstall) return;
+        deferredInstall.prompt(); await deferredInstall.userChoice;
+        deferredInstall = null; $("btnInstalar").hidden = true;
+      });
+      $("btnDiag").addEventListener("click", async () => {
+        const out = [], ok = (c, t) => out.push((c ? "✔ " : "✖ ") + t);
+        const get = async u => { try { return await fetch(u, { cache: "no-store" }); } catch (_) { return null; } };
+        ok(location.protocol === "https:" || location.hostname === "localhost", "Se abre por HTTPS (" + location.protocol + ")");
+        let r = await get("manifest.json");
+        ok(r && r.ok, "manifest.json " + (r && r.ok ? "encontrado" : "NO encontrado (súbelo junto a index.html)"));
+        if (r && r.ok) {
+          try { const m = await r.json(); ok(m.start_url && m.icons && m.icons.length >= 2, "manifest.json válido"); }
+          catch (_) { ok(false, "manifest.json no es JSON válido"); }
+        }
+        for (const u of ["sw.js"]) {
+          r = await get(u); ok(r && r.ok, u + (r && r.ok ? " encontrado" : " NO encontrado (súbelo al repositorio)"));
+        }
+        let reg = null;
+        try { reg = await navigator.serviceWorker.getRegistration(); } catch (_) {}
+        ok(reg && reg.active, "Service worker activo" + (swError ? " — error: " + swError : " (si falla, recarga la página una vez)"));
+        ok(!!deferredInstall, "Chrome ofrece instalar ahora");
+        out.push(matchMedia("(display-mode: standalone)").matches ? "ℹ Ya estás en la app instalada" : "ℹ Estás en el navegador");
+        $("diagOut").textContent = out.join("\n");
+      });
+
+      function initPWA() {
+        if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+        if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
+        navigator.serviceWorker.register("./sw.js").then(reg => {
+          reg.addEventListener("updatefound", () => {
+            const nw = reg.installing;
+            if (nw) nw.addEventListener("statechange", () => {
+              if (nw.state === "installed" && navigator.serviceWorker.controller) showToast("Nueva versión lista: reabre la app");
+            });
+          });
+        }).catch(e => { swError = String(e && e.message || e); });
+      }
+
+      syncExpectedInput();
+      if (loadWarn) showToast(loadWarn);
+
+      // Inicialización
+      renderDenominations();
+      initPWA();
+    })();
+  </script>
+</body>
+</html>
